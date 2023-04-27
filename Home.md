@@ -4,6 +4,6 @@ This project is a simplified version of the main branch project of a Dockerized 
 
 # Project Details 
 
-This repository consists of two branches: the `main` branch includes a version of the Docker container with R using `rocker-verse 4.2.2` image; the `r-with-jupyter` branch includes a version of the Docker container with R using `jupyter/r-notebook:2023-04-10` image. The `rocker-verse 4.2.2 container was built to run R code on R-studio. However, due to constraints and incompatibility of the Macbook arm64, I wasn't successful in bringing up the R-studio. The `jupyter/r-notebook:2023-04-10` was built to run on JupyterLab, which contains the Python module by default.  
+This repository consists of two branches: the `main` branch includes a version of the Docker container with R using `rocker-verse 4.2.2` image; the `r-with-jupyter` branch includes a version of the Docker container with R using `jupyter/r-notebook:2023-04-10` image. The `rocker-verse 4.2.2` container was built to run R code on R-studio. However, due to constraints and incompatibility of the Macbook arm64, I wasn't successful in bringing up the R-studio. The `jupyter/r-notebook:2023-04-10` was built to run on JupyterLab, which contains the Python module by default.  
 
 To learn more about Susan's other research and project, refer to her [personal website](https://wang264y.github.io/).
